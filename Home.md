@@ -1,4 +1,4 @@
-Welcome to the SPOS wiki!
+Welcome to the SPOS wiki!<br>
 This page contains the list of practicals for SPOS
 
 **GROUP A**
