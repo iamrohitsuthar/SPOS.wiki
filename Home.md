@@ -21,7 +21,7 @@ This page contains the list of practicals for SPOS
 2. [LEX File Stats Program](https://github.com/iamrohitsuthar/SPOS/tree/master/LEX_FILE_STATS)<br>
 (Write a program using Lex specifications to implement lexical analysis phase of the compiler to count no. of words, lines, and characters of the given input file)
 
-3. [Yacc Program Java Variable Declaration Syntax validation] (https://github.com/iamrohitsuthar/SPOS/tree/master/YACC_VARIABLE_DECLARATION)<br>
+3. [Yacc Program Java Variable Declaration Syntax validation](https://github.com/iamrohitsuthar/SPOS/tree/master/YACC_VARIABLE_DECLARATION)<br>
 (Write a program using YACC specifications to implement the syntax analysis phase of the compiler to validate type and syntax of variable declaration in Java.)
 
 **GROUP C**
